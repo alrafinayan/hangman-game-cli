@@ -1,0 +1,17 @@
+{
+  "name": "hangman-game-cli",
+  "version": "1.0.0",
+  "description": "Hangman word game logic with a small built-in word list.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "game",
+    "hangman",
+    "cli",
+    "javascript"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
